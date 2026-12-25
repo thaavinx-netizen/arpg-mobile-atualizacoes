@@ -1,9 +1,9 @@
 {
- "versao": "0.2.0",
+ "versao": "0.2.1",
  "casca_min": 1,
- "arquivo": "jogo-0.2.0.pck",
- "sha256": "d5741f4d683c0fd9862629657c1e4cc56acfedbf3a166e48875eacde0a443716",
- "tamanho": 5354120,
- "notas": "Guerreiro novo, em quadrinho sombrio",
+ "arquivo": "jogo-0.2.1.pck",
+ "sha256": "a714bc1abddef4a9548ed214b8161b8ddcef9f3657c61cd482668eb05a4913a6",
+ "tamanho": 5354440,
+ "notas": "Corrige o jogo fechando sozinho (era a música)",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
