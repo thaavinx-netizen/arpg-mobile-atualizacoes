@@ -1,9 +1,9 @@
 {
- "versao": "0.1.1",
+ "versao": "0.1.2",
  "casca_min": 1,
- "arquivo": "jogo-0.1.1.pck",
- "sha256": "f1321c4154b3b959dbbce07c85d9ad30f3c00f81aeb67b2713cde26a6db16bd6",
- "tamanho": 6530760,
- "notas": "Corrige o jogo fechando sozinho",
+ "arquivo": "jogo-0.1.2.pck",
+ "sha256": "6b3c61aa6fe59caa27e337195ef29c6f66260131a5cde646d30e806c9060f84b",
+ "tamanho": 6536300,
+ "notas": "Mostra o motivo quando o jogo fecha sozinho",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
