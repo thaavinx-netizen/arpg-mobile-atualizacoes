@@ -1,9 +1,9 @@
 {
- "versao": "0.1.0",
+ "versao": "0.1.1",
  "casca_min": 1,
- "arquivo": "jogo-0.1.0.pck",
- "sha256": "f1377e655eb714dfe4e1646329156859b05d111075affee6f876c4074d57a96e",
- "tamanho": 6528824,
- "notas": "Primeira masmorra",
+ "arquivo": "jogo-0.1.1.pck",
+ "sha256": "f1321c4154b3b959dbbce07c85d9ad30f3c00f81aeb67b2713cde26a6db16bd6",
+ "tamanho": 6530760,
+ "notas": "Corrige o jogo fechando sozinho",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
