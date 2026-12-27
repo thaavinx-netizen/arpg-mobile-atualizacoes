@@ -1,9 +1,9 @@
 {
- "versao": "0.5.0",
+ "versao": "0.6.0",
  "casca_min": 1,
- "arquivo": "jogo-0.5.0.pck",
- "sha256": "8acccfef5950714768aaf6530518086c9bf16c9b0d825aa9a757cdbeb5c0d9cb",
- "tamanho": 15938220,
- "notas": "Oito classes para jogar: Arqueira, Bárbaro, Paladino, Assassina, Maga, Necromante e Caçador de Sangue se juntam ao Guerreiro.",
+ "arquivo": "jogo-0.6.0.pck",
+ "sha256": "4df4a6d3ae6e4ac528c89581c72af8ac718cadaa5603062dfd0f8c312c507a07",
+ "tamanho": 15994672,
+ "notas": "Oito classes para jogar e 17 pedras que mudam as habilidades. As pedras caem de elites, baús e do chefe; encaixe em Habilidades.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
