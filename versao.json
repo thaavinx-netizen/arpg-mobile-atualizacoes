@@ -1,9 +1,9 @@
 {
- "versao": "0.7.1",
+ "versao": "0.8.0",
  "casca_min": 1,
- "arquivo": "jogo-0.7.1.pck",
- "sha256": "9aa03dff57918f369256f345f0d337b5cc6450afedaa9582aed3cb4a063e40f4",
- "tamanho": 16056840,
- "notas": "Duas auras para cada herói, que sobem de nível junto com ele.",
+ "arquivo": "jogo-0.8.0.pck",
+ "sha256": "db06d8355ac7986520e9ab7d456d3c5cff086669cc08be6baec2370eab534e8d",
+ "tamanho": 17787256,
+ "notas": "Visual novo: pedra com relevo, luz das tochas, salas com tema, botões e telas refeitos.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
