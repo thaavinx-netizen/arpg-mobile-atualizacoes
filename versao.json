@@ -1,9 +1,9 @@
 {
- "versao": "0.4.0",
+ "versao": "0.5.0",
  "casca_min": 1,
- "arquivo": "jogo-0.4.0.pck",
- "sha256": "55527d8e0f49bbe05d6f645f25b04740548c185fe02095f5cd67b2e6b2e9fdb1",
- "tamanho": 7025452,
- "notas": "Arqueira jogável: arcos, quatro habilidades novas e itens próprios. Toque em Trocar de classe no acampamento.",
+ "arquivo": "jogo-0.5.0.pck",
+ "sha256": "8acccfef5950714768aaf6530518086c9bf16c9b0d825aa9a757cdbeb5c0d9cb",
+ "tamanho": 15938220,
+ "notas": "Oito classes para jogar: Arqueira, Bárbaro, Paladino, Assassina, Maga, Necromante e Caçador de Sangue se juntam ao Guerreiro.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
