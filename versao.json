@@ -1,9 +1,9 @@
 {
- "versao": "0.3.0",
+ "versao": "0.3.2",
  "casca_min": 1,
- "arquivo": "jogo-0.3.0.pck",
- "sha256": "a71b1cc41d12d20a3b4671e9be91c0a99b986764a543f35910f9997dd81a57a1",
- "tamanho": 5364744,
- "notas": "Árvore de talentos do Guerreiro e tela de classes. Seus pontos voltaram para gastar de novo.",
+ "arquivo": "jogo-0.3.2.pck",
+ "sha256": "45e0c7d60a97411a8c471c37f14113f751245d9f94af97570413709dd90be8b0",
+ "tamanho": 5403584,
+ "notas": "Mapa gigante de talentos para as 8 classes, com quase 500 pontos. Eles melhoram tipos de habilidade, elementos e atributos. Seus pontos foram devolvidos.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
