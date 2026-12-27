@@ -1,9 +1,9 @@
 {
- "versao": "0.3.3",
+ "versao": "0.4.0",
  "casca_min": 1,
- "arquivo": "jogo-0.3.3.pck",
- "sha256": "07a83bbeebc682828929f0903375f4f8a27700f3e8f3478da48f4b78598d5def",
- "tamanho": 5409284,
- "notas": "Batalha automática (botão Auto) e correção do guerreiro que andava de costas depois do Giro.",
+ "arquivo": "jogo-0.4.0.pck",
+ "sha256": "55527d8e0f49bbe05d6f645f25b04740548c185fe02095f5cd67b2e6b2e9fdb1",
+ "tamanho": 7025452,
+ "notas": "Arqueira jogável: arcos, quatro habilidades novas e itens próprios. Toque em Trocar de classe no acampamento.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
