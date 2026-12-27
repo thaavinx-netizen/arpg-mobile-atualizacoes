@@ -1,9 +1,9 @@
 {
- "versao": "0.2.1",
+ "versao": "0.3.0",
  "casca_min": 1,
- "arquivo": "jogo-0.2.1.pck",
- "sha256": "a714bc1abddef4a9548ed214b8161b8ddcef9f3657c61cd482668eb05a4913a6",
- "tamanho": 5354440,
- "notas": "Corrige o jogo fechando sozinho (era a música)",
+ "arquivo": "jogo-0.3.0.pck",
+ "sha256": "a71b1cc41d12d20a3b4671e9be91c0a99b986764a543f35910f9997dd81a57a1",
+ "tamanho": 5364744,
+ "notas": "Árvore de talentos do Guerreiro e tela de classes. Seus pontos voltaram para gastar de novo.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
