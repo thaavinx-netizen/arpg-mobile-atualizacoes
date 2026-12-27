@@ -1,9 +1,9 @@
 {
- "versao": "0.3.1",
+ "versao": "0.3.2",
  "casca_min": 1,
- "arquivo": "jogo-0.3.1.pck",
- "sha256": "32a6f9c3662bb35d2670dae1b4479df939311da345e62ae7a953872b6b986d97",
- "tamanho": 5383224,
- "notas": "Árvore de talentos redesenhada em quadrinho, com ícones e animação.",
+ "arquivo": "jogo-0.3.2.pck",
+ "sha256": "12f606d7d5642079643e1a1eae3c7ffdee167fb2956076d90f1f8556acd5c35b",
+ "tamanho": 5400704,
+ "notas": "Mapa gigante de talentos para as 8 classes. Os pontos melhoram tipos de habilidade, elementos e atributos. Seus pontos foram devolvidos.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
