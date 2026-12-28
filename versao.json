@@ -2,8 +2,8 @@
  "versao": "0.8.0",
  "casca_min": 1,
  "arquivo": "jogo-0.8.0.pck",
- "sha256": "db06d8355ac7986520e9ab7d456d3c5cff086669cc08be6baec2370eab534e8d",
- "tamanho": 17787256,
- "notas": "Visual novo: pedra com relevo, luz das tochas, salas com tema, botões e telas refeitos.",
+ "sha256": "6b37427a9471d23ffd4747e18f80ac56c5f8ef7a63e9635be358f6e5ac9e12a6",
+ "tamanho": 17795008,
+ "notas": "Visual novo da masmorra e das telas, mochila redesenhada e botão que desmonta tudo que for pior que o seu.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
