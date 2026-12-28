@@ -1,9 +1,9 @@
 {
- "versao": "0.10.2",
+ "versao": "0.11.0",
  "casca_min": 1,
- "arquivo": "jogo-0.10.2.pck",
- "sha256": "2e8a37d2f3dc8ae4d2c6427b20e63a6d4b55c320d26526fdae04cc943fd3fb43",
- "tamanho": 22975116,
- "notas": "Acampamento novo. Heróis começam só com o ataque básico e as habilidades vêm de cristais; quem já jogava fica com as suas.",
+ "arquivo": "jogo-0.11.0.pck",
+ "sha256": "0269998773ff58b094d809373288e751d638c63ed9c3efbdd676180e6cfcf106",
+ "tamanho": 25938968,
+ "notas": "Campanha: pântano, floresta congelada e castelo de sangue, com nove fases, história em quadrinhos, três dificuldades, chefes com item próprio e gente nova no acampamento.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
