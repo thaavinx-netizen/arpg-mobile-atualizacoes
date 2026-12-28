@@ -1,9 +1,9 @@
 {
- "versao": "0.9.1",
+ "versao": "0.10.0",
  "casca_min": 1,
- "arquivo": "jogo-0.9.1.pck",
- "sha256": "877150b9868664d547c8083a4b8398b912bbdb3c2a8e389ae1068c80fe8f46f4",
- "tamanho": 18412164,
- "notas": "O craft agora sorteia o afixo, com a chance de cada um na tela.",
+ "arquivo": "jogo-0.10.0.pck",
+ "sha256": "4c5102b28a6bc50533cf70d0d4ce7cc8558c7f991cb437c084fc98ab2b3b2566",
+ "tamanho": 18636764,
+ "notas": "Craft com orbes: 40 orbes e 7 versões Maiores, tela nova e limite de crafts por item. As suas brasas viram orbes.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
