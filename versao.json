@@ -1,9 +1,9 @@
 {
- "versao": "0.11.0",
+ "versao": "0.12.0",
  "casca_min": 1,
- "arquivo": "jogo-0.11.0.pck",
- "sha256": "0269998773ff58b094d809373288e751d638c63ed9c3efbdd676180e6cfcf106",
- "tamanho": 25938968,
- "notas": "Campanha: pântano, floresta congelada e castelo de sangue, com nove fases, história em quadrinhos, três dificuldades, chefes com item próprio e gente nova no acampamento.",
+ "arquivo": "jogo-0.12.0.pck",
+ "sha256": "4f0c5988163ff99d0e15ed2237a203944e67677bb200b525edc52a0569cd1e53",
+ "tamanho": 26714448,
+ "notas": "Mana no lugar da recarga: habilidades normais saem sem espera. 24 habilidades e 16 gemas de suporte novas. Mais inimigos, sequência de mortes com prêmio e Fuligem, o mascote que pega os itens.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
