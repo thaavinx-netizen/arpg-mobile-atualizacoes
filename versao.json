@@ -1,9 +1,9 @@
 {
- "versao": "0.10.1",
+ "versao": "0.10.2",
  "casca_min": 1,
- "arquivo": "jogo-0.10.1.pck",
- "sha256": "805be2cfb728b660da5f83e477a6c928311c0e0200691510fa603ade57b2bf4c",
- "tamanho": 22581440,
- "notas": "Desenhos novos em todo o jogo: habilidades, auras, gemas, itens, talentos, retratos dos heróis e tela de abertura.",
+ "arquivo": "jogo-0.10.2.pck",
+ "sha256": "2e8a37d2f3dc8ae4d2c6427b20e63a6d4b55c320d26526fdae04cc943fd3fb43",
+ "tamanho": 22975116,
+ "notas": "Acampamento novo. Heróis começam só com o ataque básico e as habilidades vêm de cristais; quem já jogava fica com as suas.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
