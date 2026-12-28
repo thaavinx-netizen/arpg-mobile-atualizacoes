@@ -1,9 +1,9 @@
 {
- "versao": "0.7.1",
+ "versao": "0.8.0",
  "casca_min": 1,
- "arquivo": "jogo-0.7.1.pck",
- "sha256": "9aa03dff57918f369256f345f0d337b5cc6450afedaa9582aed3cb4a063e40f4",
- "tamanho": 16056840,
- "notas": "Duas auras para cada herói, que sobem de nível junto com ele.",
+ "arquivo": "jogo-0.8.0.pck",
+ "sha256": "6b37427a9471d23ffd4747e18f80ac56c5f8ef7a63e9635be358f6e5ac9e12a6",
+ "tamanho": 17795008,
+ "notas": "Visual novo da masmorra e das telas, mochila redesenhada e botão que desmonta tudo que for pior que o seu.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
