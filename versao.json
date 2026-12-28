@@ -1,9 +1,9 @@
 {
- "versao": "0.8.0",
+ "versao": "0.9.0",
  "casca_min": 1,
- "arquivo": "jogo-0.8.0.pck",
- "sha256": "6b37427a9471d23ffd4747e18f80ac56c5f8ef7a63e9635be358f6e5ac9e12a6",
- "tamanho": 17795008,
- "notas": "Visual novo da masmorra e das telas, mochila redesenhada e botão que desmonta tudo que for pior que o seu.",
+ "arquivo": "jogo-0.9.0.pck",
+ "sha256": "d2e634171a39111980b53e7cffada1731eb84631e9df6a918e978f6834465a2c",
+ "tamanho": 18411940,
+ "notas": "Fendas mais vivas: ladrão de tesouro, horda, caçador, portal raro e santuários. Gemas com níveis até o 20. O jogo agora se chama Umbraterra.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
