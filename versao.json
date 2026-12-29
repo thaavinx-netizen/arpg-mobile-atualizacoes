@@ -1,9 +1,9 @@
 {
- "versao": "0.13.3",
+ "versao": "0.13.4",
  "casca_min": 1,
- "arquivo": "jogo-0.13.3.pck",
- "sha256": "122bee0aaa7f88f809bf0353b86034108cabf427e3d4711687d7064ea8748946",
- "tamanho": 27038988,
- "notas": "Na tela de Gemas, o botão Tirar deixa o espaço da habilidade livre. Nenhum cristal enche sozinho, e o botão some da luta.",
+ "arquivo": "jogo-0.13.4.pck",
+ "sha256": "9729790d79cbd6ec3f2c3d1fa5d93b74ce06c70e04ded7bb0568506b412730cb",
+ "tamanho": 27039708,
+ "notas": "No automático, o herói usa habilidade enquanto tiver mana, também nos chefes. O ataque básico fica para quando a mana acaba.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
