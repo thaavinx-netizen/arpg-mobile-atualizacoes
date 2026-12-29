@@ -1,9 +1,9 @@
 {
- "versao": "0.13.0",
+ "versao": "0.13.1",
  "casca_min": 1,
- "arquivo": "jogo-0.13.0.pck",
- "sha256": "b4492310d6ffea21dc26c44ddcb793acfac6f0ec232b68160309d05b3bf36e29",
- "tamanho": 27034396,
- "notas": "Fenda do dia com prêmio, a Porta Selada e a chefe secreta Umbra, 8 conjuntos de itens e uma versão rara para cada uma das 56 gemas.",
+ "arquivo": "jogo-0.13.1.pck",
+ "sha256": "28c5b6bfa9e5706b6bc28f5affa2d92a323ed5558b9cb4ec73457fd1a2067b46",
+ "tamanho": 27036508,
+ "notas": "O automático agora recolhe os itens antes de seguir para a próxima sala ou sair pelo portal.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
