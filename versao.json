@@ -1,9 +1,9 @@
 {
- "versao": "0.13.1",
+ "versao": "0.13.2",
  "casca_min": 1,
- "arquivo": "jogo-0.13.1.pck",
- "sha256": "28c5b6bfa9e5706b6bc28f5affa2d92a323ed5558b9cb4ec73457fd1a2067b46",
- "tamanho": 27036508,
- "notas": "O automático agora recolhe os itens antes de seguir para a próxima sala ou sair pelo portal.",
+ "arquivo": "jogo-0.13.2.pck",
+ "sha256": "17a25e61c4adf92ff2515f3e57e68f1dc000afe6d6cc805122df079df874720e",
+ "tamanho": 27038396,
+ "notas": "Com a mochila cheia, Fuligem desmonta as piores peças e continua recolhendo. Ele poupa o que é melhor que o seu, únicos, a melhor peça de cada conjunto e o que você já trabalhou no craft.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
