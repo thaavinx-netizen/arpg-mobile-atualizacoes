@@ -1,9 +1,9 @@
 {
- "versao": "0.13.4",
+ "versao": "0.13.5",
  "casca_min": 1,
- "arquivo": "jogo-0.13.4.pck",
- "sha256": "9729790d79cbd6ec3f2c3d1fa5d93b74ce06c70e04ded7bb0568506b412730cb",
- "tamanho": 27039708,
- "notas": "No automático, o herói usa habilidade enquanto tiver mana, também nos chefes. O ataque básico fica para quando a mana acaba.",
+ "arquivo": "jogo-0.13.5.pck",
+ "sha256": "f09107b856304d4f4bb1ea0ff8aec757c1fb8896f23289f3ca08e3199fb45303",
+ "tamanho": 27040204,
+ "notas": "O botão Unir tudo junta os cristais e as gemas de 3 em 3, nível por nível, até não dar mais.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
