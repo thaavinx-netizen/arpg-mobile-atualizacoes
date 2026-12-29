@@ -1,9 +1,9 @@
 {
- "versao": "0.13.2",
+ "versao": "0.13.3",
  "casca_min": 1,
- "arquivo": "jogo-0.13.2.pck",
- "sha256": "17a25e61c4adf92ff2515f3e57e68f1dc000afe6d6cc805122df079df874720e",
- "tamanho": 27038396,
- "notas": "Com a mochila cheia, Fuligem desmonta as piores peças e continua recolhendo. Ele poupa o que é melhor que o seu, únicos, a melhor peça de cada conjunto e o que você já trabalhou no craft.",
+ "arquivo": "jogo-0.13.3.pck",
+ "sha256": "122bee0aaa7f88f809bf0353b86034108cabf427e3d4711687d7064ea8748946",
+ "tamanho": 27038988,
+ "notas": "Na tela de Gemas, o botão Tirar deixa o espaço da habilidade livre. Nenhum cristal enche sozinho, e o botão some da luta.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
