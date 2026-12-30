@@ -1,9 +1,9 @@
 {
- "versao": "0.14.1",
+ "versao": "0.14.2",
  "casca_min": 1,
- "arquivo": "jogo-0.14.1.pck",
- "sha256": "319c79d001682303ee36e406ae2a2b8a94ac72b40fe839f3264f3fd1c954577f",
- "tamanho": 27322252,
- "notas": "No automático, o herói agora luta andando durante a Horda.",
+ "arquivo": "jogo-0.14.2.pck",
+ "sha256": "ad5e16053e37d080dc7ae9dd81bfb6b8c0d5e0f38972f3ee55192bf8d6961c81",
+ "tamanho": 27321996,
+ "notas": "Com a mochila cheia, Fuligem desmonta todas as peças ruins de uma vez.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
