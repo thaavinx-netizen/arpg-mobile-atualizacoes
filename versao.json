@@ -1,9 +1,9 @@
 {
- "versao": "0.14.0",
+ "versao": "0.14.1",
  "casca_min": 1,
- "arquivo": "jogo-0.14.0.pck",
- "sha256": "897cdf9626360513c9cc9aa6294d8ee085e62050735a089e9ad55fed928d4abc",
- "tamanho": 27320540,
- "notas": "67 pontos novos na árvore: mana, projéteis e três que mudam o jeito de jogar. E a Gema da Arqueira Espectral.",
+ "arquivo": "jogo-0.14.1.pck",
+ "sha256": "319c79d001682303ee36e406ae2a2b8a94ac72b40fe839f3264f3fd1c954577f",
+ "tamanho": 27322252,
+ "notas": "No automático, o herói agora luta andando durante a Horda.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
