@@ -1,9 +1,9 @@
 {
- "versao": "0.13.5",
+ "versao": "0.14.0",
  "casca_min": 1,
- "arquivo": "jogo-0.13.5.pck",
- "sha256": "f09107b856304d4f4bb1ea0ff8aec757c1fb8896f23289f3ca08e3199fb45303",
- "tamanho": 27040204,
- "notas": "O botão Unir tudo junta os cristais e as gemas de 3 em 3, nível por nível, até não dar mais.",
+ "arquivo": "jogo-0.14.0.pck",
+ "sha256": "897cdf9626360513c9cc9aa6294d8ee085e62050735a089e9ad55fed928d4abc",
+ "tamanho": 27320540,
+ "notas": "67 pontos novos na árvore: mana, projéteis e três que mudam o jeito de jogar. E a Gema da Arqueira Espectral.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
