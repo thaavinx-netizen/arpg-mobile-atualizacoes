@@ -1,9 +1,9 @@
 {
- "versao": "0.14.2",
+ "versao": "0.14.3",
  "casca_min": 1,
- "arquivo": "jogo-0.14.2.pck",
- "sha256": "ad5e16053e37d080dc7ae9dd81bfb6b8c0d5e0f38972f3ee55192bf8d6961c81",
- "tamanho": 27321996,
- "notas": "Com a mochila cheia, Fuligem desmonta todas as peças ruins de uma vez.",
+ "arquivo": "jogo-0.14.3.pck",
+ "sha256": "13a23199b46c400a42b49d89c63f7364d14f29361c3e7ff92a9ff6702d13f77e",
+ "tamanho": 27322348,
+ "notas": "As listas do ferreiro, do mercador e da mochila rolam com o dedo em qualquer lugar.",
  "app": "https://github.com/thaavinx-netizen/arpg-mobile-atualizacoes/raw/main/arpg.apk"
 }
